@@ -1,0 +1,6 @@
+/vendor/
+.env
+node_modules/
+npm-debug.log
+yarn-error.log
+/.phpunit.result.cache
